@@ -1,0 +1,7 @@
+interface:
+  display_name: "YouTube NotebookLM Study"
+  short_description: "Turn a YouTube link into a Chinese study note with NotebookLM visuals and GitHub-hosted images."
+  default_prompt: "Use $youtube-notebooklm-study to turn this YouTube link into a Chinese learning Markdown note."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,16 @@
+{
+  "name": "youtube-notebooklm-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Codex skill assets for generating Chinese Markdown study notes from YouTube videos via NotebookLM.",
+  "scripts": {
+    "setup": "node ./scripts/setup.js",
+    "study": "node ./scripts/study.js",
+    "render": "node ./scripts/render-markdown.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
